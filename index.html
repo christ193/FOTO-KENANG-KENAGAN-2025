@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PINKY DANGEROUS FAMILY GALLERY</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #ffffff;
+      color: #fff;
+      text-align: center;
+    }
+
+    header {
+      padding: 20px;
+      background: linear-gradient(90deg, rgb(255, 155, 250), rgb(159, 236, 255));
+      color: #000000;
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .logo .pink { color: #ff0280; }
+    .logo .orange { color: orange; }
+
+    .hero {
+      position: relative;
+      width: 100%;
+      height: auto;
+      overflow: hidden;
+    }
+
+    .slide {
+      display: none;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      padding: 20px;
+      animation: fadeIn 0.8s ease-in-out;
+    }
+
+    .slide.active {
+      display: grid;
+    }
+
+    .item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .item img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+    }
+
+    .caption {
+      margin-top: 6px;
+      font-size: 14px;
+      color: #000;
+      font-weight: 500;
+    }
+
+    .dots {
+      margin: 15px 0;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #555;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .dot.active {
+      background: rgb(0, 0, 0);
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      Foto Kenangan <span class="pink">FOTO KENANG-KENAGANGAN </span> <span class="orange">2025</span>
+    </div>
+  </header>
+
+  <div class="hero">
+    <!-- Slide 1 -->
+    <div class="slide active">
+      <div class="item"><img src="https://media.discordapp.net/attachments/1180548442217525349/1199204560649072722/COK.png?ex=6951ff47&is=6950adc7&hm=0e5e4ee5f842c74f4ff83b7342b4ff0cdecb5f6eb585537fa6521ca7f2cb61bb&=&format=webp&quality=lossless&width=550&height=309" alt="foto 1"><p class="caption">Foto Bareng 92 Hoover</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1180548442217525349/1200150211046150184/Screenshot_2024-01-26_034250.png?ex=69517b7c&is=695029fc&hm=b17c656773483d7836dc7b56e1c5eb94e1e386ed1d2ea2706e64d43dcd2dae69&=&format=webp&quality=lossless&width=1521&height=856" alt="foto 2"><p class="caption">Foto Bareng 92 Hoover 1</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1180548442217525349/1201204123454943432/Screenshot_2024-01-29_012321.png?ex=69520544&is=6950b3c4&hm=c8eefa7b378fd1671daa985f972e2f41ad643080934f3d49351fe6b824422327&=&format=webp&quality=lossless&width=1521&height=856" alt="foto 3"><p class="caption">Foto Bareng 92 Hoover 2</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1180548442217525349/1201204125262696548/Screenshot_2024-01-29_013018.png?ex=69520544&is=6950b3c4&hm=d5d5ec82e1faab92cae41175856642088ed9accbcd55a7aca8bb8ef23791e439&=&format=webp&quality=lossless&width=1521&height=856" alt="foto 4"><p class="caption">Foto Bareng 92 Hoover 3</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1180548442217525349/1201564490655862894/Screenshot_2024-01-30_012252.png?ex=69520362&is=6950b1e2&hm=863beb1ef98b6d6a6c0068ea02eb8b977986d4d470741e3e53260638b635d8c1&=&format=webp&quality=lossless&width=1521&height=856" alt="foto 5"><p class="caption">Foto Bareng 92 Hoover 4</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1180548442217525349/1202303512411906068/Screenshot_2024-02-01_020901.png?ex=695210a7&is=6950bf27&hm=399f8067f60bfaf255ed329cd97a0dd3229b0f2796c968f6f8aac5e7e7cf3f91&=&format=webp&quality=lossless&width=1521&height=856" alt="foto 6"><p class="caption">Foto Bareng 92 Hoover 5</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1180548442217525349/1214991440958980167/Screenshot_2024-03-07_022943.png?ex=695214b4&is=6950c334&hm=47b2c7448f9f3fa5482fe0ccc587dc13dd785ab01fab77bc2e1ddf72ca6db60e&=&format=webp&quality=lossless&width=1521&height=856" alt="foto 7"><p class="caption">Foto Bareng 92 Hoover 6</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1315624899687219200/1330645109502640198/218_20250120033900_1.png?ex=69519c54&is=69504ad4&hm=5b8c6056ef9f4063b7f234c86556867910c29b6927d681bc00aaa3d461c94ef9&=&format=webp&quality=lossless&width=1521&height=856" alt="foto 8"><p class="caption">Foto Bareng Rwa Bhineda 1</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1315624899687219200/1330645110223933603/Screenshot_167-1.png?ex=69519c54&is=69504ad4&hm=0e8c4acd579d61d434cdc396d720b0816a77f55e3a2d32678893b92c8363d263&=&format=webp&quality=lossless&width=1521&height=856" alt="foto 9"><p class="caption">Foto Bareng Rwa Bhineda 2</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1315624899687219200/1330647247268085930/Screenshot_2025-01-20_050729.png?ex=69519e51&is=69504cd1&hm=ddce1f9608f790a97ad38c7e1c1a0d46b245f1a105cd5536fdb81ca357c3e1e6&=&format=webp&quality=lossless&width=1568&height=855" alt="foto 10"><p class="caption">Foto Bareng Rwa Bhineda 3</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1315624899687219200/1330647251462258749/Screenshot_2025-01-20_051344.png?ex=69519e52&is=69504cd2&hm=1ad57aac265e3b36137c516faadedbc8c77820fab9353cabfdb31d5694e37c5b&=&format=webp&quality=lossless&width=1581&height=856" alt="foto 11"><p class="caption">Foto Bareng Rwa Bhineda 4</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1315624899687219200/1330647252246597704/Screenshot_2025-01-20_051533.png?ex=69519e53&is=69504cd3&hm=4b0e220f1c77c778f99b89484fb7bd3be1cc718e9d41b2004c2d791cdebf33c3&=&format=webp&quality=lossless&width=1583&height=856" alt="foto 12"><p class="caption">Foto Bareng Rwa Bhineda 5</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1315624899687219200/1348478615670624317/Screenshot_2025-01-20_051344.png?ex=6951e393&is=69509213&hm=29f0cc45a02081017477355a0c68a0e3c9a786e278f9dad56a442b186353c4ea&=&format=webp&quality=lossless&width=1580&height=855" alt="foto 13"><p class="caption">Foto Bareng Rwa Bhineda 6</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1338892555177164840/image.png?ex=6951f39c&is=6950a21c&hm=ab6ac2ca1452a58e4b549bc32cac246b3f87eda6ca3a2dd2efd27f47cafe0f77&=&format=webp&quality=lossless&width=1521&height=856" alt="foto 14"><p class="caption">Foto Serta Nusantara 1</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1378302309636771911/0C60873B-2B25-4D87-B4E6-9C285A2EC41B.png?ex=69519f4e&is=69504dce&hm=2f469fc97feee2ad033a9249432d8ff7ac7fcaccb653615047c2d8c0d929dbd4&=&format=webp&quality=lossless&width=1872&height=853" alt="foto 15"><p class="caption">Foto Serta Nusantara 2</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1397897471383965716/image.png?ex=6951b7b8&is=69506638&hm=5266b27f2c6371c374aa9aa0c0ce45da0d210c1b1a89a467d18359acee225a78&=&format=webp&quality=lossless&width=550&height=309" alt="foto 16"><p class="caption">FOTO NUSKIT</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1398149840881586277/333BB69D-CDBE-4FD3-9A16-BED5282FFADA.png?ex=6951fa02&is=6950a882&hm=84e82f0864acbfba4e10b64437c8cfa8f0d42cf5b393094cec82b469eae6ce5f&=&format=webp&quality=lossless" alt="foto 17"><p class="caption">FOTO NUSKIT 1</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1398149510760501372/A986B008-14E9-4863-96A4-749E895C9956.png?ex=6951f9b3&is=6950a833&hm=c7ace53bfa86081f78591ea4ce794035f7b7bf9e2bfeb7e5e250df6d6a048165&=&format=webp&quality=lossless&width=1089&height=856" alt="foto 18"><p class="caption">FOTO NUSKIT 2</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1398155593948332124/31C8CC6B-5B81-4759-AE86-2C259213B484.png?ex=6951ff5e&is=6950adde&hm=2b36497fbf60955f4c45f54935558f4fb3525c80a58dd288d88319e311f5494b&=&format=webp&quality=lossless&width=1872&height=804" alt="foto 19"><p class="caption">FOTO NUSKIT 3</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1398156292631035966/9996E723-8F3C-44F2-BBEB-02B3570C00DD.png?ex=69520004&is=6950ae84&hm=f86f6b34c44e83b701ee41779ec68f872b0b814836647e4961d708d7360b7834&=&format=webp&quality=lossless&width=550&height=237" alt="foto 20"><p class="caption">FOTO NUSKIT 4</p></div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1398157460728053770/B2DD9333-0ABB-480D-A855-E6EE5B2DD454.png?ex=6952011b&is=6950af9b&hm=7673cd01e2eb947aed261ad8aefd8f5e6eccd4f02f0055e9e538dec8fcde76b4&=&format=webp&quality=lossless&width=550&height=234" alt="foto 1"><p class="caption">FOTO NUSKIT 5</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1398158011608076328/51ECDBE4-C9A4-47B6-B038-6C40910FA146.png?ex=6952019e&is=6950b01e&hm=7ee3428bb96e9d4d031351278aee79e32390b09b88aceca58b8be6068d444dfe&=&format=webp&quality=lossless&width=550&height=237" alt="foto 2"><p class="caption">FOTO NUSKIT 6</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1398158829547425846/14790B13-A3EA-4E8E-A9A9-9E5012666350.png?ex=69520261&is=6950b0e1&hm=dfdbe1e367029a07c8b9aac63200841edd21b5ee0302a90e5c8bf6be821337a6&=&format=webp&quality=lossless&width=1872&height=800" alt="foto 3"><p class="caption">FOTO NUSKIT 7</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1398159106786721792/E62E5B28-5564-4C31-90EB-8CDC1A3A33BC.png?ex=695202a3&is=6950b123&hm=e5d609b88735ea92b4988699226e16755a7eee151cda5eef6c42aa3f429e9c5b&=&format=webp&quality=lossless&width=1872&height=803" alt="foto 4"><p class="caption">FOTO NUSKIT 8</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1401141272118300733/F3BB7382-3B41-4AE9-A65A-83E40DFA8A97.png?ex=6951a73f&is=695055bf&hm=35f59a9cc9da7fbee97596d2e1305c8efd6d590db50684846fcc5c01e4f92104&=&format=webp&quality=lossless&width=1872&height=804" alt="foto 5"><p class="caption">FOTO NUSKIT 9</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1401142223420264458/image.png?ex=6951a822&is=695056a2&hm=baef4c093b07d0e1c2fe139160b2ff57d24f57fe9691b1afbc8940a9c691e6a1&=&format=webp&quality=lossless&width=1872&height=800" alt="foto 6"><p class="caption">FOTO NUSKIT 10</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1401141913003884584/A1388872-A8E9-468B-8B50-BA33925E9DA0.png?ex=6951a7d8&is=69505658&hm=f2834ac6677e8b6291420d52868b0c267bde18af65f2b0a8253c63c9a7aa20f7&=&format=webp&quality=lossless&width=550&height=234" alt="foto 7"><p class="caption">FOTO NUSKIT 11</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1401142709640499250/7CFACC71-EE2F-4044-8703-0951CD17E043.png?ex=6951a895&is=69505715&hm=42c123caf8ac4de05d64533e9f6684f06f35d770a5c849138eb92934ac140f73&=&format=webp&quality=lossless&width=1872&height=817" alt="foto 8"><p class="caption">FOTO NUSKIT 12</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1400484038619435060/CDB5DDD1-5241-4F2D-B0C0-EA55980C3F9B.png?ex=6951e626&is=695094a6&hm=0cee7b4da15362fa8c906345bc796a52bd670df7317838b0144d4f5333a829fd&=&format=webp&quality=lossless&width=550&height=240" alt="foto 9"><p class="caption">FOTO NUSKIT 13</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1400789477244538970/D7B74F57-E314-4AA8-9148-F63AD16EF028.png?ex=6951b11c&is=69505f9c&hm=e2b59b4bc0580f7e648a1f22243e0549e6bbe61b539b0a4f640f980c243c3013&=&format=webp&quality=lossless&width=1872&height=805" alt="foto 10"><p class="caption">FOTO NUSKIT 14</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1428270927715762287/image.png?ex=695221f5&is=6950d075&hm=c354469cc572afde6fdc52e28ecea6310d1db0cd724f35d9423dca887ba88903&=&format=webp&quality=lossless&width=550&height=267" alt="foto 11"><p class="caption">FOTO SENTRA NYSANTARA 1</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1016390133131514008/1440987242318532720/image.png?ex=695197b2&is=69504632&hm=26f10c339a050b72f3fdeb3df40d8157b5ab088e60711648e8b32e1f72481e27&=&format=webp&quality=lossless&width=550&height=309" alt="foto 12"><p class="caption">FOTO SENTRA NYSANTARA 2</p></div> 
+      <div class="item"><img src="https://media.discordapp.net/attachments/1297887816285552650/1446183885137383494/image.png?ex=69520a73&is=6950b8f3&hm=048aa9697ed92f7adf7ee8f751c6056319fa026831c52dabb8d6eb877b7b26f3&=&format=webp&quality=lossless&width=481&height=350" alt="foto 13"><p class="caption">FOTO SENTRA NYSANTARA 3-JEREMI</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1297887816285552650/1446417543047811153/F8EEFB95-D3F4-4607-8A0A-F3FA79964B61.png?ex=6951928f&is=6950410f&hm=0f506bae8a6d862a6072f532e3032d86b5b1d5fa2a4b688b9b927bcb2b94d151&=&format=webp&quality=lossless&width=1301&height=856" alt="foto 14"><p class="caption">FOTO SENTRA NYSANTARA 4-MEDIC</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1297887816285552650/1446417543404454019/94B64E24-E2B3-49E0-B077-DFB4E07AF86F.png?ex=6951928f&is=6950410f&hm=f2e6cbb39bbf8d199c67b0b651b4c7e883719eaa90140c877bddf43abb12c637&=&format=webp&quality=lossless&width=1272&height=856" alt="foto 15"><p class="caption">FOTO SENTRA NYSANTARA 5-MEDIC</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1297887816285552650/1446417543681151017/16B24FAF-2309-4370-898A-8BB91FB885BC.png?ex=6951928f&is=6950410f&hm=2662950ded6d1ee9c42aaf711b3be643cbe7dcf2216c54c3563df308478abbe0&=&format=webp&quality=lossless&width=1313&height=856" alt="foto 16"><p class="caption">FOTO SENTRA NYSANTARA 6-MEDIC</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1297887816285552650/1446443102012440757/image.png?ex=6951aa5d&is=695058dd&hm=5ea3b7357f633b69973f746f606a7d6d222948042a98665fb7fa5cbf826f2580&=&format=webp&quality=lossless&width=1389&height=856" alt="foto 17"><p class="caption">FOTO SENTRA NYSANTARA 7-MEDIC</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1297887816285552650/1450492842647748640/image.png?ex=6951e57a&is=695093fa&hm=cd910faf48b4c540f5e56bde1c514ea57910f95cbaa6a648d26791bcf9398228&=&format=webp&quality=lossless" alt="foto 18"><p class="caption">FOTO SENTRA NYSANTARA 8-MEDIC</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1297887816285552650/1450493310874685615/image.png?ex=6951e5ea&is=6950946a&hm=bc3ed913ec0e99a44f1fb6be19f43471fa99069d04ac5ea5b3c41927230ef19f&=&format=webp&quality=lossless" alt="foto 19"><p class="caption">FOTO SENTRA NYSANTARA 9-MEDIC</p></div>
+      <div class="item"><img src="https://media.discordapp.net/attachments/1394109249369407518/1450196883862458449/screenshot.jpg?ex=69522358&is=6950d1d8&hm=ce49ba3177b77e5eb359a567cb20f04a951c69b79952ad06a28246fe90163a08&=&format=webp&width=1522&height=856" alt="foto 20"><p class="caption">FOTO SENTRA NYSANTARA 10-MEDIC</p></div>
+    </div>
+
+    <!-- Dots -->
+    <div class="dots"></div>
+  </div>
+
+<script>
+  const slides = document.querySelectorAll('.slide');
+  const dotsContainer = document.querySelector('.dots');
+
+  slides.forEach((_, i) => {
+    const dot = document.createElement('div');
+    dot.classList.add('dot');
+    if (i === 0) dot.classList.add('active');
+    dot.addEventListener('click', () => showSlide(i));
+    dotsContainer.appendChild(dot);
+  });
+
+  const dots = document.querySelectorAll('.dot');
+  let currentIndex = 0;
+
+  function showSlide(index) {
+    slides[currentIndex].classList.remove('active');
+    dots[currentIndex].classList.remove('active');
+    currentIndex = index;
+    slides[currentIndex].classList.add('active');
+    dots[currentIndex].classList.add('active');
+  }
+</script>
+</body>
+</html>
